@@ -1,0 +1,7 @@
+{
+  "name": "ListingGenius AI",
+  "description": "Professional AI-powered content writer for Amazon and eBay listings. Generate SEO-optimized titles, bullet points, and descriptions from product details or photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
